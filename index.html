@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsha Sharma — B.Tech IT Student &amp; Aspiring Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Harsha Sharma — B.Tech Information Technology student at Chameli Devi Group of Institutions, Indore. Aspiring Software Engineer, Java Developer, and AI Enthusiast."
+  />
+
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-lavender"></div>
+    <div class="orb orb-cyan"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#top" class="brand" aria-label="Harsha Sharma Home">
+        <span class="brand-monogram" aria-hidden="true">HS</span>
+        <span class="brand-meta">
+          <span class="brand-name">Harsha Sharma</span>
+          <span class="brand-sub">B.Tech IT &rsquo;28</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a
+          href="assets/Harsha_Sharma_Resume.pdf"
+          download="Harsha_Sharma_Resume.pdf"
+          class="btn btn-ghost btn-sm nav-resume-btn"
+          aria-label="Download Harsha Sharma Resume PDF"
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Switch color theme"
+          title="Toggle Dark / Light Mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#education" class="mobile-link">Education</a>
+      <a href="#certifications" class="mobile-link">Certifications</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a
+        href="assets/Harsha_Sharma_Resume.pdf"
+        download="Harsha_Sharma_Resume.pdf"
+        class="btn btn-primary mobile-resume-btn"
+      >
+        Download Resume
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section container" id="hero">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Indore, India &middot; Class of 2028</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Harsha Sharma.</span>
+          </h1>
+
+          <div class="hero-subtitle-wrap" aria-live="polite">
+            <p class="hero-subtitle">
+              <span class="role-static">Aspiring Software Engineer</span>
+              <span class="role-sep" aria-hidden="true">|</span>
+              <span class="role-static">Java Developer</span>
+              <span class="role-sep" aria-hidden="true">|</span>
+              <span class="role-static">AI Enthusiast</span>
+            </p>
+            <div class="hero-typed-line">
+              <span class="typed-prefix">&gt;_ currently focused on</span>
+              <span class="typed-text" id="typedRole">Java &amp; Problem Solving</span>
+              <span class="typed-cursor" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <p class="hero-intro">
+            I am an Information Technology student passionate about software development,
+            problem-solving, and exploring the possibilities of Artificial Intelligence.
+          </p>
+
+          <p class="hero-tagline">
+            &ldquo;Building ideas into meaningful digital experiences.&rdquo;
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Let&rsquo;s Connect</span>
+            </a>
+            <a
+              href="assets/Harsha_Sharma_Resume.pdf"
+              download="Harsha_Sharma_Resume.pdf"
+              class="btn btn-ghost"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="12" y1="18" x2="12" y2="12" />
+                <polyline points="9 15 12 18 15 15" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Real Personal Photo + Glowing Gradient Frame + Floating Tech Icons -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="portrait-stage">
+            <div class="portrait-aura" aria-hidden="true"></div>
+
+            <div class="portrait-ring">
+              <div class="portrait-frame">
+                <img
+                  src="assets/harsha-sharma.jpg"
+                  alt="Harsha Sharma, B.Tech Information Technology student"
+                  class="portrait-img"
+                />
+              </div>
+            </div>
+
+            <!-- Floating Tech Icons -->
+            <div class="float-chip chip-java" aria-hidden="true">
+              <span class="chip-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+                  <line x1="6" y1="2" x2="6" y2="4" />
+                  <line x1="10" y1="2" x2="10" y2="4" />
+                  <line x1="14" y1="2" x2="14" y2="4" />
+                </svg>
+              </span>
+              <span class="chip-label">Java</span>
+            </div>
+
+            <div class="float-chip chip-ai" aria-hidden="true">
+              <span class="chip-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+                </svg>
+              </span>
+              <span class="chip-label">AI &amp; GenAI</span>
+            </div>
+
+            <div class="float-chip chip-db" aria-hidden="true">
+              <span class="chip-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                  <path d="M3 12a9 3 0 0 0 18 0" />
+                </svg>
+              </span>
+              <span class="chip-label">MySQL</span>
+            </div>
+
+            <div class="float-chip chip-code" aria-hidden="true">
+              <span class="chip-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <span class="chip-label">DSA &amp; OOP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section container" id="about">
+      <div class="section-header reveal">
+        <span class="section-kicker">01 // ABOUT ME</span>
+        <h2 class="section-title">Curious mind. Purposeful code.</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card about-narrative reveal">
+          <div class="about-lead">
+            <span class="about-pill">B.Tech IT &middot; 2nd Year</span>
+            <span class="about-pill about-pill-cyan">Indore, Madhya Pradesh</span>
+          </div>
+          <p>
+            I am currently pursuing my <strong>Bachelor of Technology in Information Technology</strong>
+            at Chameli Devi Group of Institutions, Indore (Class of 2028). I enjoy learning how
+            software systems work under the hood, developing practical projects, and translating
+            core computer science concepts into clean, reliable applications.
+          </p>
+          <p>
+            Driven by curiosity and a continuous learning mindset, I actively strengthen my
+            foundations in <strong>Java, Object-Oriented Programming, Data Structures, and DBMS</strong>
+            while exploring emerging fields such as <strong>Artificial Intelligence, Generative AI, and Cloud Computing</strong>.
+            My goal is to build thoughtful, real-world solutions that create genuine value for people.
+          </p>
+
+          <div class="about-strengths">
+            <span class="strength-tag">Problem Solving</span>
+            <span class="strength-tag">Continuous Learning</span>
+            <span class="strength-tag">Teamwork</span>
+            <span class="strength-tag">Leadership</span>
+            <span class="strength-tag">Communication</span>
+          </div>
+        </article>
+
+        <div class="about-bento reveal reveal-delay-1">
+          <div class="glass-card bento-item">
+            <div class="bento-icon icon-lavender">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div>
+              <span class="bento-label">Academic Track</span>
+              <h3 class="bento-value">B.Tech in IT</h3>
+              <p class="bento-note">Graduating 2028 &middot; CDGI Indore</p>
+            </div>
+          </div>
+
+          <div class="glass-card bento-item">
+            <div class="bento-icon icon-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <div>
+              <span class="bento-label">Primary Stack</span>
+              <h3 class="bento-value">Java &amp; SQL</h3>
+              <p class="bento-note">OOP, DSA &amp; Web Foundations</p>
+            </div>
+          </div>
+
+          <div class="glass-card bento-item">
+            <div class="bento-icon icon-lavender">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a8 8 0 0 0-8 8c0 3.4 2.1 6.3 5 7.4V20a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-2.6c2.9-1.1 5-4 5-7.4a8 8 0 0 0-8-8z" />
+                <line x1="9" y1="21" x2="15" y2="21" />
+              </svg>
+            </div>
+            <div>
+              <span class="bento-label">Mindset</span>
+              <h3 class="bento-value">Builder &amp; Learner</h3>
+              <p class="bento-note">Exploring AI &amp; Cloud Tech</p>
+            </div>
+          </div>
+
+          <div class="glass-card bento-item">
+            <div class="bento-icon icon-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <span class="bento-label">Based In</span>
+              <h3 class="bento-value">Indore, India</h3>
+              <p class="bento-note">Open to Internships &amp; Collaborations</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section container" id="skills">
+      <div class="section-header reveal">
+        <span class="section-kicker">02 // SKILLS &amp; INTERESTS</span>
+        <h2 class="section-title">Foundations I build with.</h2>
+        <p class="section-desc">
+          An honest snapshot of the programming languages, core CS fundamentals, tools, and emerging domains I work with and actively learn.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming -->
+        <article class="glass-card skill-card reveal">
+          <div class="skill-card-head">
+            <div class="skill-icon-box icon-lavender">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="m7 10 3 2-3 2" />
+                <line x1="13" y1="14" x2="17" y2="14" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="skill-card-title">Programming</h3>
+              <p class="skill-card-sub">Core languages for logic &amp; apps</p>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">
+              <span class="skill-dot"></span>
+              Java
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot"></span>
+              Python <small>(Basics)</small>
+            </span>
+          </div>
+        </article>
+
+        <!-- Core Concepts -->
+        <article class="glass-card skill-card reveal reveal-delay-1">
+          <div class="skill-card-head">
+            <div class="skill-icon-box icon-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="5" r="2.5" />
+                <circle cx="6" cy="18" r="2.5" />
+                <circle cx="18" cy="18" r="2.5" />
+                <path d="M12 7.5V12m0 0-4.5 4M12 12l4.5 4" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="skill-card-title">Core Concepts</h3>
+              <p class="skill-card-sub">Computer science fundamentals</p>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">
+              <span class="skill-dot dot-cyan"></span>
+              Data Structures &amp; Algorithms
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot dot-cyan"></span>
+              Object-Oriented Programming
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot dot-cyan"></span>
+              DBMS
+            </span>
+          </div>
+        </article>
+
+        <!-- Technologies -->
+        <article class="glass-card skill-card reveal">
+          <div class="skill-card-head">
+            <div class="skill-icon-box icon-lavender">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="skill-card-title">Technologies &amp; Tools</h3>
+              <p class="skill-card-sub">Web, database &amp; version control</p>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">
+              <span class="skill-dot"></span>
+              HTML
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot"></span>
+              CSS
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot"></span>
+              MySQL
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot"></span>
+              Git
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot"></span>
+              GitHub
+            </span>
+          </div>
+        </article>
+
+        <!-- Interests -->
+        <article class="glass-card skill-card reveal reveal-delay-1">
+          <div class="skill-card-head">
+            <div class="skill-icon-box icon-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="skill-card-title">Areas of Interest</h3>
+              <p class="skill-card-sub">Exploring what&rsquo;s next</p>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">
+              <span class="skill-dot dot-cyan"></span>
+              Artificial Intelligence
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot dot-cyan"></span>
+              Generative AI
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot dot-cyan"></span>
+              Cloud Computing
+            </span>
+            <span class="skill-pill">
+              <span class="skill-dot dot-cyan"></span>
+              Software Engineering
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section container" id="projects">
+      <div class="section-header reveal">
+        <span class="section-kicker">03 // SELECTED PROJECTS</span>
+        <h2 class="section-title">Ideas brought into practice.</h2>
+        <p class="section-desc">
+          Projects designed to strengthen my engineering fundamentals and solve real-world problems with clean structure and thoughtful UX.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Pahal -->
+        <article class="glass-card project-card reveal" data-project="pahal">
+          <div class="project-preview preview-pahal" aria-hidden="true">
+            <div class="mockup-chrome">
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+              <span class="chrome-url">pahal.consent / dashboard</span>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-row mockup-header-row">
+                <div>
+                  <span class="mockup-eyebrow">Privacy Control</span>
+                  <span class="mockup-heading">Permission Ledger</span>
+                </div>
+                <span class="mockup-badge badge-active">Protected</span>
+              </div>
+              <div class="mockup-toggle-list">
+                <div class="mockup-toggle-item">
+                  <span>Profile Identity Access</span>
+                  <span class="mini-switch is-on"></span>
+                </div>
+                <div class="mockup-toggle-item">
+                  <span>Location Telemetry</span>
+                  <span class="mini-switch"></span>
+                </div>
+                <div class="mockup-toggle-item">
+                  <span>Third-Party Analytics</span>
+                  <span class="mini-switch"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-top">
+              <span class="project-type">Privacy &amp; Access Platform</span>
+              <span class="project-index">01</span>
+            </div>
+
+            <h3 class="project-title">Pahal</h3>
+            <p class="project-description">
+              A user consent and data permission management platform designed to give individuals
+              transparent visibility and granular control over how their personal data permissions
+              are granted, tracked, and revoked.
+            </p>
+
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">OOP</span>
+            </div>
+
+            <div class="project-actions">
+              <!-- Update href with your actual GitHub repository URL -->
+              <a
+                href="https://github.com/harshasharma1202-alt/pahal-consent-platform"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm placeholder-link"
+                data-placeholder-label="Pahal GitHub repository"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <!-- Update href or keep modal preview -->
+              <button
+                type="button"
+                class="btn btn-primary btn-sm project-modal-btn"
+                data-project-id="pahal"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                <span>Live Demo</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Student Management System -->
+        <article class="glass-card project-card reveal reveal-delay-1" data-project="sms">
+          <div class="project-preview preview-sms" aria-hidden="true">
+            <div class="mockup-chrome">
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+              <span class="chrome-url">StudentManagement.java</span>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-row mockup-header-row">
+                <div>
+                  <span class="mockup-eyebrow">Core Java + DBMS</span>
+                  <span class="mockup-heading">Academic Directory</span>
+                </div>
+                <span class="mockup-badge badge-cyan">CRUD Ready</span>
+              </div>
+              <div class="mockup-table">
+                <div class="mockup-tr mockup-th">
+                  <span>ID</span>
+                  <span>Student</span>
+                  <span>Branch</span>
+                  <span>Status</span>
+                </div>
+                <div class="mockup-tr">
+                  <span>#IT28-01</span>
+                  <span>Aarav Verma</span>
+                  <span>B.Tech IT</span>
+                  <span class="status-ok">Active</span>
+                </div>
+                <div class="mockup-tr">
+                  <span>#IT28-02</span>
+                  <span>Riya Patel</span>
+                  <span>B.Tech IT</span>
+                  <span class="status-ok">Active</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-top">
+              <span class="project-type">Java &amp; Database Application</span>
+              <span class="project-index">02</span>
+            </div>
+
+            <h3 class="project-title">Student Management System</h3>
+            <p class="project-description">
+              A Java-based application built around Object-Oriented Programming principles to
+              store, search, update, and manage student records cleanly with structured validation
+              and relational database operations.
+            </p>
+
+            <div class="project-tech">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">OOP</span>
+              <span class="tech-tag">DBMS</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Git</span>
+            </div>
+
+            <div class="project-actions">
+              <!-- Update href with your actual GitHub repository URL -->
+              <a
+                href="https://github.com/harshasharma1202-alt/student-management-system"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm placeholder-link"
+                data-placeholder-label="Student Management System GitHub repository"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-primary btn-sm project-modal-btn"
+                data-project-id="sms"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                <span>Live Demo</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section container" id="education">
+      <div class="section-header reveal">
+        <span class="section-kicker">04 // EDUCATION</span>
+        <h2 class="section-title">Academic foundation.</h2>
+      </div>
+
+      <div class="education-timeline reveal">
+        <article class="glass-card edu-card">
+          <div class="edu-marker" aria-hidden="true">
+            <span class="edu-node"></span>
+          </div>
+          <div class="edu-content">
+            <div class="edu-top">
+              <div>
+                <span class="edu-badge">Undergraduate Degree</span>
+                <h3 class="edu-degree">Bachelor of Technology (B.Tech) in Information Technology</h3>
+                <p class="edu-school">Chameli Devi Group of Institutions, Indore</p>
+              </div>
+              <div class="edu-year-pill">
+                <span class="edu-year-label">Expected Graduation</span>
+                <span class="edu-year-val">2028</span>
+              </div>
+            </div>
+
+            <p class="edu-summary">
+              Currently in my 2nd year, building a strong technical foundation across software
+              engineering, programming methodologies, database systems, and problem-solving.
+            </p>
+
+            <div class="edu-coursework">
+              <span class="course-tag">Data Structures &amp; Algorithms</span>
+              <span class="course-tag">Object-Oriented Programming</span>
+              <span class="course-tag">Database Management Systems</span>
+              <span class="course-tag">Java Programming</span>
+              <span class="course-tag">Web Foundations</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section class="section container" id="certifications">
+      <div class="section-header reveal">
+        <span class="section-kicker">05 // CERTIFICATIONS &amp; ACHIEVEMENTS</span>
+        <h2 class="section-title">Milestones &amp; continuous growth.</h2>
+        <p class="section-desc">
+          Industry-aligned training, certifications, workshops, and a growing log of hackathons and achievements.
+        </p>
+      </div>
+
+      <div class="cert-filters reveal" role="tablist" aria-label="Filter certifications and achievements">
+        <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" type="button" data-filter="certification" role="tab" aria-selected="false">Certifications &amp; Training</button>
+        <button class="filter-btn" type="button" data-filter="milestone" role="tab" aria-selected="false">Workshops &amp; Achievements</button>
+      </div>
+
+      <div class="certs-grid" id="certsGrid">
+        <!-- Certification 1 (from resume) -->
+        <article class="glass-card cert-card reveal" data-category="certification">
+          <div class="cert-head">
+            <span class="cert-type">Certification &middot; Java EE</span>
+            <span class="cert-date">July 2026</span>
+          </div>
+          <h3 class="cert-title">Red Hat Application Development I: Programming in Java EE (AD183 - RHA)</h3>
+          <p class="cert-issuer">Red Hat Academy &middot; Ver. 7.0</p>
+          <p class="cert-desc">
+            Completed 32 credit hours of structured training focused on enterprise Java programming concepts and application development workflows.
+          </p>
+          <div class="cert-footer">
+            <span class="cert-badge">Certificate of Attendance</span>
+            <span class="cert-hours">32 Credit Hours</span>
+          </div>
+        </article>
+
+        <!-- Certification 2 (from resume) -->
+        <article class="glass-card cert-card reveal reveal-delay-1" data-category="certification">
+          <div class="cert-head">
+            <span class="cert-type cert-type-cyan">Training Badge &middot; Cloud</span>
+            <span class="cert-date">July 2026</span>
+          </div>
+          <h3 class="cert-title">AWS Academy Graduate — Cloud Developing</h3>
+          <p class="cert-issuer">Amazon Web Services (AWS) Academy</p>
+          <p class="cert-desc">
+            Completed 40 hours of hands-on cloud developing training covering cloud architecture fundamentals, services, and application deployment.
+          </p>
+          <div class="cert-footer">
+            <span class="cert-badge">Training Badge</span>
+            <span class="cert-hours">40 Hours</span>
+          </div>
+        </article>
+
+        <!-- Modular Slot for Future Workshops, Hackathons & Achievements -->
+        <!--
+          TO ADD NEW CERTIFICATIONS, WORKSHOPS, OR HACKATHONS:
+          Copy one of the <article class="glass-card cert-card"> blocks above
+          or add entries in script.js -> additionalMilestones.
+        -->
+        <article class="glass-card cert-card cert-placeholder reveal" data-category="milestone">
+          <div class="cert-head">
+            <span class="cert-type">Workshops &amp; Hackathons</span>
+            <span class="cert-date">In Progress</span>
+          </div>
+          <h3 class="cert-title">Upcoming Hackathons &amp; Technical Workshops</h3>
+          <p class="cert-issuer">Modular Achievement Slot</p>
+          <p class="cert-desc">
+            Dedicated space for upcoming hackathons, AI/GenAI workshops, coding contest rankings,
+            and technical certifications as I continue my B.Tech IT journey.
+          </p>
+          <div class="cert-footer">
+            <span class="cert-badge">Ready for Updates</span>
+            <span class="cert-hours">2026 &ndash; 2028</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section container" id="contact">
+      <div class="section-header reveal">
+        <span class="section-kicker">06 // LET&rsquo;S CONNECT</span>
+        <h2 class="section-title">Have an idea or opportunity?</h2>
+        <p class="section-desc">
+          Let&rsquo;s build something meaningful together. Feel free to reach out for internships,
+          collaborations, or tech conversations.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Channels -->
+        <div class="contact-info reveal">
+          <div class="glass-card contact-card">
+            <div class="contact-card-item">
+              <div class="contact-icon icon-lavender">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">Email</span>
+                <a href="mailto:harshasharma1202@gmail.com" class="contact-value">harshasharma1202@gmail.com</a>
+              </div>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copyEmailBtn"
+                data-copy="harshasharma1202@gmail.com"
+                aria-label="Copy email address"
+                title="Copy email"
+              >
+                Copy
+              </button>
+            </div>
+
+            <a
+              href="https://www.linkedin.com/in/harsha-sharma-692364329/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card-item contact-link-row"
+            >
+              <div class="contact-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/harsha-sharma-692364329</span>
+              </div>
+              <span class="row-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a
+              href="https://github.com/harshasharma1202-alt"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card-item contact-link-row"
+            >
+              <div class="contact-icon icon-lavender">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/harshasharma1202-alt</span>
+              </div>
+              <span class="row-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <div class="contact-card-item">
+              <div class="contact-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Indore, Madhya Pradesh, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="glass-card contact-form reveal reveal-delay-1" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Ananya Verma" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="senderSubject">Subject</label>
+            <input type="text" id="senderSubject" name="subject" placeholder="Internship opportunity / Project collaboration" required />
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about your idea, role, or how we can work together..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitFormBtn">
+              <span>Send Message</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+            <span class="form-hint">Responds quickly via email</span>
+          </div>
+
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-monogram" aria-hidden="true">HS</span>
+          <span class="brand-meta">
+            <span class="brand-name">Harsha Sharma</span>
+            <span class="brand-sub">Building ideas into meaningful digital experiences.</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="mailto:harshasharma1202@gmail.com" class="social-icon" aria-label="Email Harsha Sharma" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/harsha-sharma-692364329/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+          </svg>
+        </a>
+        <a
+          href="https://github.com/harshasharma1202-alt"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+          </svg>
+        </a>
+        <a href="#top" class="social-icon back-to-top" aria-label="Back to top" title="Back to top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Harsha Sharma. Crafted in Indore, Madhya Pradesh.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Preview Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-panel glass-card">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close project preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <span class="modal-kicker" id="modalKicker">PROJECT PREVIEW</span>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-highlights">
+        <h4>Key Engineering Highlights</h4>
+        <ul id="modalHighlights"></ul>
+      </div>
+
+      <div class="modal-tech" id="modalTech"></div>
+
+      <div class="modal-footer-note" id="modalNote"></div>
+
+      <div class="modal-actions">
+        <a id="modalGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+          <span>GitHub Repository (Placeholder)</span>
+        </a>
+        <a id="modalDemoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>Open Demo URL (Placeholder)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
